@@ -1,0 +1,41 @@
+# Credentials and local tooling
+.env
+.env.*
+!.env.example
+.claude/
+.vscode/
+.idea/
+*.pem
+*.key
+
+# Dependency installs and builds
+.venv/
+node_modules/
+dist/
+dist-ssr/
+build/
+
+# Local workspace and evaluation output
+/backend/data/
+/backend/qdrant_data/
+/backend/faiss_indexes/
+/backend/eval/fixtures/
+/backend/eval/output/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Logs, coverage, caches and operating system files
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage*
+coverage.xml
+htmlcov/
+coverage/
+.DS_Store
+Thumbs.db
